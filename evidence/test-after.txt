@@ -1,0 +1,10 @@
+$ npm test
+> node --test
+
+▶ Booking API (14 tests) - pass
+▶ date helpers (7 tests) - pass
+▶ Booking API safety (7 tests) - pass
+ℹ tests 28
+ℹ suites 3
+ℹ pass 28
+ℹ fail 0
